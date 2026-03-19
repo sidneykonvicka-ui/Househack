@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
+
+:root {
+  --accent: #52B788;
+  --accent-dark: #2d6a4f;
+  --bg-primary: #0a0f0d;
+  --bg-card: #111a14;
+  --bg-card-hover: #162019;
+  --border: #1e2d22;
+  --text-primary: #e2f0e8;
+  --text-muted: #6b8f72;
+}
+
+* {
+  font-family: 'DM Mono', monospace;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: #2d4a35;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
